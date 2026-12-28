@@ -1,0 +1,19 @@
+node_modules/
+.next/
+.cache/
+.DS_Store
+
+# konfigurasi (berisi akses meeting)
+.env*
+!.env.example
+*.db
+*.db-*
+settings.json*
+
+# data yang ditulis bot saat berjalan
+bot.log*
+shots/
+state/
+
+# Penanda waktu hidup terakhir app
+/alive
